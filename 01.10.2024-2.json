@@ -1,0 +1,25 @@
+{
+    "name": "Paula Fitzgerald",
+    "age": 50,
+    "address": {
+        "street": "Jennifer Corner",
+        "city": "Port Maryville",
+        "state": "Massachusetts",
+        "zip": "98755"
+    },
+    "contact": {
+        "phone": "(348)330-9813",
+        "servicePhone": "800371605"
+    },
+    "birthday": "1975-25-02",
+    "ip": "158.160.67.148",
+    "foo": "bar",
+    "profile": {
+        "about": "Indeed real myself. Hot citizen return whole. Crime hot add toward.\nAlmost senior firm however.\nHold win involve interest at. Paper sometimes growth decade behind trade candidate. Again radio trip.",
+        "bio": "Stock let hold card along exactly. Range black no bag. Heart same to usually Democrat allow.\nRemain full will customer. Main develop south miss note hot special."
+    },
+    "currency": [
+        "BHD",
+        "Bahraini dinar"
+    ]
+}
