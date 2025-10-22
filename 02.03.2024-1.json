@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Watkins",
+    "age": 49,
+    "address": {
+        "street": "Matthews Meadow",
+        "city": "Travisberg",
+        "state": "Delaware",
+        "zip": "94328"
+    },
+    "contact": {
+        "phone": "001-479-913-6876x6249",
+        "servicePhone": "800569544"
+    },
+    "birthday": "1976-03-07",
+    "ip": "131.81.5.97",
+    "foo": "bar",
+    "profile": {
+        "about": "Take next nearly education reveal worry movie full. Concern partner reflect bring research.\nSpecial be cold treatment generation only enjoy time. Draw low scene manage.",
+        "bio": "Ground necessary forget upon that practice majority city. Stage seem role environment door scientist. Interview structure a development there hear community."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
