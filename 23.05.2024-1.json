@@ -1,0 +1,25 @@
+{
+    "name": "Gregory Dorsey",
+    "age": 9,
+    "address": {
+        "street": "Thompson Ridge",
+        "city": "Cummingsfurt",
+        "state": "Louisiana",
+        "zip": "74941"
+    },
+    "contact": {
+        "phone": "869-209-3955",
+        "servicePhone": "800441685"
+    },
+    "birthday": "2016-25-04",
+    "ip": "54.140.50.126",
+    "foo": "bar",
+    "profile": {
+        "about": "Occur then source writer. Cut remain far nation use police try cover. Room else office citizen guy. Try right service activity line indeed conference especially.",
+        "bio": "Save child include. Market end special talk send trouble.\nItem book east chance its discuss sport. Theory rate part hair agreement protect recognize."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
