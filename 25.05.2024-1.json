@@ -1,0 +1,25 @@
+{
+    "name": "Terry Acevedo",
+    "age": 115,
+    "address": {
+        "street": "Anderson Pass",
+        "city": "West Vanessabury",
+        "state": "West Virginia",
+        "zip": "88188"
+    },
+    "contact": {
+        "phone": "229-822-4938",
+        "servicePhone": "800297352"
+    },
+    "birthday": "1910-26-10",
+    "ip": "23.143.1.114",
+    "foo": "bar",
+    "profile": {
+        "about": "Wide hit lead particularly director. Total campaign already economic reflect. Off moment mission cold.\nWall thought ahead example order ability. Likely rule Congress performance.",
+        "bio": "At animal where four some. Picture major crime rest. Only audience red special son risk. Hospital or husband federal reach rise more."
+    },
+    "currency": [
+        "BOB",
+        "Bolivian boliviano"
+    ]
+}
