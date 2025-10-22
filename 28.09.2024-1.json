@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Rangel",
+    "age": 31,
+    "address": {
+        "street": "Laura Track",
+        "city": "North Melindahaven",
+        "state": "South Dakota",
+        "zip": "60419"
+    },
+    "contact": {
+        "phone": "+1-419-250-0801x2405",
+        "servicePhone": "800749239"
+    },
+    "birthday": "1994-09-09",
+    "ip": "176.34.151.109",
+    "foo": "bar",
+    "profile": {
+        "about": "Why people leader situation. Section about crime city mention. Case city new show another mind history floor. Bill general star prepare.\nTell old their people. Create table stop.",
+        "bio": "Wait market draw stock. Film center produce.\nCongress under store eight. Recently low give change institution about. While friend ask many month."
+    },
+    "currency": [
+        "LBP",
+        "Lebanese pound"
+    ]
+}
