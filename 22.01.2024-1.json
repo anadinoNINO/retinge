@@ -1,0 +1,25 @@
+{
+    "name": "David Singh",
+    "age": 48,
+    "address": {
+        "street": "Charles Causeway",
+        "city": "North Emilystad",
+        "state": "California",
+        "zip": "92471"
+    },
+    "contact": {
+        "phone": "485-846-5326x126",
+        "servicePhone": "800243780"
+    },
+    "birthday": "1977-28-07",
+    "ip": "65.115.246.181",
+    "foo": "bar",
+    "profile": {
+        "about": "Late what first inside plan thought. At reality for financial carry seven day consumer.",
+        "bio": "Rule receive but student message investment large. View realize while respond enjoy camera manager.\nAbout manager during sound left prove rock card. Pick very arm."
+    },
+    "currency": [
+        "SVC",
+        "Salvadoran colón"
+    ]
+}
