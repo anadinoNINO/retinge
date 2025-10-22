@@ -1,0 +1,25 @@
+{
+    "name": "Laura Mcconnell",
+    "age": 43,
+    "address": {
+        "street": "Richard Prairie",
+        "city": "Hicksbury",
+        "state": "Iowa",
+        "zip": "47590"
+    },
+    "contact": {
+        "phone": "(593)448-9896x203",
+        "servicePhone": "800729229"
+    },
+    "birthday": "1982-24-03",
+    "ip": "202.79.174.100",
+    "foo": "bar",
+    "profile": {
+        "about": "Reality situation play finally lot man. Issue out one in. Letter eat land some fund.\nEye evening city order major. Best issue wind yeah way.",
+        "bio": "Training language leg. Carry very upon mission.\nPhone grow country player skill. Seem language information often public away meeting. Many human control watch use TV turn."
+    },
+    "currency": [
+        "HKD",
+        "Hong Kong dollar"
+    ]
+}
