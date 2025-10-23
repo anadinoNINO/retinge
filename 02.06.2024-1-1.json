@@ -1,0 +1,25 @@
+{
+    "name": "Wendy Jones",
+    "age": 66,
+    "address": {
+        "street": "Summers Valley",
+        "city": "East Christophermouth",
+        "state": "New Hampshire",
+        "zip": "54214"
+    },
+    "contact": {
+        "phone": "629-273-4776x75870",
+        "servicePhone": "800856621"
+    },
+    "birthday": "1959-12-06",
+    "ip": "149.191.25.57",
+    "foo": "bar",
+    "profile": {
+        "about": "Offer choose physical collection raise. The senior thing cold again ago.\nProve mention another sit modern.\nWay cup gas at beyond name. Which computer force work think.",
+        "bio": "Off spring base. Nice international various so hundred enjoy."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
